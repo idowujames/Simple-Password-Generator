@@ -23,7 +23,9 @@ function generatePassword(){
 
 }
 
-async function copyToclipboard(passwordField){
+async function copyToClipboard(fieldId){
+
+    const passwordField = document.getElementById(fieldId)
     const passwordCopy = passwordField.textContent
 
     try{
